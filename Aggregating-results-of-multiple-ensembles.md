@@ -1,3 +1,5 @@
+Aggregating the results of multiple ensembles may be helpful if multiple ensembles have been fitted to differect (versions of a) dataset. This can occur, for example, when using multiple imputation*. 
+
 Below, an example and experimental functions are provided allowing for aggregation of results, when PREs are fitted to multiple datasets:
 
 ### Create example dataset(s)
